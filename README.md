@@ -56,16 +56,21 @@ The model will be evaluated using:
 ```text
 xgboost-network-intrusion-detection/
 │
-├── data/
-├── notebooks/
-├── src/
-├── models/
-├── results/
-├── app/
-├── docs/
-├── README.md
+├── app.py
 ├── requirements.txt
-└── .gitignore
+├── README.md
+├── .gitignore
+│
+├── models/
+│   └── xgboost_intrusion_model.pkl
+│
+├── data/
+│   ├── network_intrusion_dataset.csv
+│   └── prepared_network_intrusion_features.csv
+│
+├── reports/
+├── notebooks/
+└── outputs/
 ```
 
 ## Expected Outcome
