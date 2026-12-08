@@ -1,7 +1,7 @@
 # XGBoost Network Intrusion Detection Model: Performance and Leakage Audit Report
 
 ## 1. Introduction
-This report documents the audit checks conducted on Group B's XGBoost model developed to classify network traffic as normal or anomalous. The audit was initiated because the original model achieved 100% performance on the test set, which warranted additional investigation.
+This report documents the audit checks conducted on XGBoost model developed to classify network traffic as normal or anomalous. The audit was initiated because the original model achieved 100% performance on the test set, which warranted additional investigation.
 
 The purpose of the audit was to investigate the unusually high performance, check for several common forms of leakage or data overlap, assess the consistency of the results, and examine whether the model depended heavily on a small number of engineered features.
 
