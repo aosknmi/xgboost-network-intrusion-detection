@@ -1,4 +1,4 @@
-# Group B: XGBoost Model Development for Network Intrusion Detection
+# XGBoost Model Development for Network Intrusion Detection
 
 ## 1. Introduction
 
