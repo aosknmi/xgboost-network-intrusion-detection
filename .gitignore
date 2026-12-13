@@ -11,9 +11,6 @@ venv/
 .env
 .env.*
 
-# Local datasets - do not publish without permission
-data/*.csv
-
 # Operating system
 .DS_Store
 Thumbs.db
